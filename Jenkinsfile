@@ -1,10 +1,11 @@
-pipeline{
-  agent any
-  stages{
-    stage('Run python'){
-    steps{
-      bat 'python test.py'
+pipeline {
+    agent any
+
+    stages {
+        stage('Run Python') {
+            steps {
+                bat '"C:\\Users\\Pavithra S\\AppData\\Local\\Programs\\Python\\Python314\\python.exe" test.py'
+            }
+        }
     }
-    }
-  }
 }
